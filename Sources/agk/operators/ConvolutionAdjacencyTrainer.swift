@@ -27,7 +27,7 @@ public struct ConvolutionAdjacencyTrainer {
                 let generatedAdjacencyMatrix = model(dataset[keyPath: trainTensorPath])
                 // print(generatedAdjacencyMatrix.unstacked())
                 // print(expectedAdjacencyMatrix.unstacked())
-                return sigmoidCrossEntropy(logits: generatedAdjacencyMatrix + epsilon, labels: expectedAdjacencyMatrix + epsilon)
+                return softmaxCrossEntropy(logits: generatedAdjacencyMatrix, probabilities: expectedAdjacencyMatrix)
                 // (expectedAdjacencyMatrix * log(expectedAdjacencyMatrix / generatedAdjacencyMatrix + 1.0)).sum()
             }
             optimizer.update(&model, along: grad)

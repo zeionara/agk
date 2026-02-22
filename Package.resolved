@@ -5,9 +5,9 @@
         "package": "swift-argument-parser",
         "repositoryURL": "https://github.com/apple/swift-argument-parser",
         "state": {
-          "branch": null,
-          "revision": "3e7d2fe99da091dcc1e4a7dd22fc3cfc2dca7937",
-          "version": "0.2.2"
+          "branch": "main",
+          "revision": "4273ad222e6c51969e8585541f9da5187ad94e47",
+          "version": null
         }
       },
       {
@@ -15,7 +15,16 @@
         "repositoryURL": "https://github.com/google/swift-benchmark",
         "state": {
           "branch": null,
-          "revision": "f70bf472b00aeaa05e2374373568c2fe459c11c7",
+          "revision": "8e0ef8bb7482ab97dcd2cd1d6855bd38921c345d",
+          "version": "0.1.0"
+        }
+      },
+      {
+        "package": "swift-log",
+        "repositoryURL": "https://github.com/apple/swift-log.git",
+        "state": {
+          "branch": "main",
+          "revision": "cb77380f88cb5efe26afd56bd583637a66ecd47b",
           "version": null
         }
       },
@@ -23,8 +32,8 @@
         "package": "swift-models",
         "repositoryURL": "https://github.com/tensorflow/swift-models.git",
         "state": {
-          "branch": "master",
-          "revision": "c67c9fc024d811e4134f379205ce49dd530f593a",
+          "branch": "main",
+          "revision": "c6366b70fc1392c4f1d6ba1194047f6589724eee",
           "version": null
         }
       },

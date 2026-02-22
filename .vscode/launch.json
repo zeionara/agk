@@ -111,8 +111,12 @@
                 "-m",
                 "conve",
                 "-d",
-                "deduplicated-dataset.txt"
+                "deduplicated-dataset.txt",
                 // "--read-embeddings"
+                "-l",
+                "0.001",
+                "-n",
+                "1000"
             ],
             "cwd": "${workspaceFolder}",
             "sourceLanguages": [
